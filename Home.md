@@ -15,7 +15,7 @@ adds:
       every code-change on the host is automatically reflected in the container's fs.
       reboot container(s) (web,nginx) and latest changes are up'n'running without rebuild. :)
 
-
+* webdebugger (wdb.server,wdb)
 
 TODOs
 -----
