@@ -23,7 +23,7 @@ TODOs
 [P] django-channels for async calls -> improves UI
 
 [P] view/page: recently_added(lastn=20)
-
+[ ] django debug toolbar 
 [X] armv7l suppport 
 
 
