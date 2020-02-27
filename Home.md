@@ -7,6 +7,15 @@ The branch is called "vostok-flavour" because i am using a RPi as workstation at
 
 Pull-request to upstream are sent if things are working fine and may be usefull for others too - or for closing a bug.
 
+some changes
+------------
+
+* adds `docker-compose.development.yml`
+    * mounts the current app sources into the web-container. this allows to deploy code-changes "live" -
+      reboot container(s) (web,nginx) and latest changes are up'n'running. :)
+
+
+
 TODOs
 -----
 
