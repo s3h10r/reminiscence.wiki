@@ -9,8 +9,8 @@ Pull-request to upstream are sent if things are working fine and may be usefull 
 
 some changes
 ------------
-
-* adds `docker-compose.development.yml`
+adds: 
+* `docker-compose.development.yml`
     * mounts the current app sources into the web-container. this allows to deploy code-changes "live" -
       reboot container(s) (web,nginx) and latest changes are up'n'running. :)
 
