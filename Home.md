@@ -13,7 +13,7 @@ adds:
 * `docker-compose.development.yml`
     * mounts the current app sources into the web-container. this allows to do code-changes "live" -
       every code-change on the host is automatically reflected in the container's fs.
-      so page-reload triggers changed code immediately. in anye case of doubt: reboot the containers(s)
+      so page-reload triggers changed code immediately. in any case of doubt: reboot the containers(s)
       (web,nginx) and the latest changes are up'n'running for sure without rebuild. :)
 
 * webdebugger (wdb.server,wdb)
