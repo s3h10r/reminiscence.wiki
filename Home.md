@@ -11,7 +11,7 @@ some changes
 ------------
 adds: 
 * `docker-compose.development.yml`
-    * mounts the current app sources into the web-container. this allows to deploy code-changes "live" -
+    * mounts the current app sources into the web-container. this allows to do code-changes "live" -
       reboot container(s) (web,nginx) and latest changes are up'n'running. :)
 
 
