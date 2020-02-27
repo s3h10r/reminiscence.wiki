@@ -19,7 +19,8 @@ adds:
 TODOs
 -----
 
-[ ] view/page: recently_added(lastn=20)
+[P] django-channels for async calls -> improves UI
+[P] view/page: recently_added(lastn=20)
 
 [X] armv7l suppport 
 
