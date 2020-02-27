@@ -25,6 +25,8 @@ TODOs
 
 [X] view/page: recently_added(lastn=10)
 
+[ ] i feel lucky - pick 1-3 links randomly (rediscover your archive)
+
 [P] django debug toolbar 
 
 [X] armv7l suppport 
