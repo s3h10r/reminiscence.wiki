@@ -12,7 +12,8 @@ some changes
 adds: 
 * `docker-compose.development.yml`
     * mounts the current app sources into the web-container. this allows to do code-changes "live" -
-      reboot container(s) (web,nginx) and latest changes are up'n'running. :)
+      every code-change on the host is automatically reflected in the container's fs.
+      reboot container(s) (web,nginx) and latest changes are up'n'running without rebuild. :)
 
 
 
