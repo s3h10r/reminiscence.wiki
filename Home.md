@@ -18,6 +18,12 @@ adds:
 
 * webdebugger (wdb.server,wdb)
 
+git notes 
+---------
+
+* https://stackoverflow.com/questions/7244321/how-do-i-update-a-github-forked-repository
+
+
 TODOs
 -----
 
@@ -28,6 +34,8 @@ TODOs
 [ ] i feel lucky - pick 1-3 links randomly (rediscover your archive)
 
 [P] django debug toolbar 
+
+[P] docker-postgres fix 
 
 [X] armv7l suppport 
 
